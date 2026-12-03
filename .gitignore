@@ -12,6 +12,8 @@ windows/build/ClaudeNotify/
 .ruff_cache/
 .mypy_cache/
 .pytest_cache/
+.coverage
+htmlcov/
 
 # ClaudeNotify 本地项目显示名标记（每台机器/每个用户自定，勿提交）
 .claude-notify
